@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Powered Business Automation Assistant
 
 An end-to-end **AI Business & Admissions Assistant** built with **Streamlit**, **Google Gemini API**, and **SQLite**. It handles grounded customer Q&A, lead capture, AI-powered lead qualification, automated email/webhook notifications, and an admin operations dashboard.
@@ -154,3 +155,6 @@ codenixia-ai-assistant/
 
 ## Live Demo Link
 - **Hosted URL:** *(Add your Streamlit Community Cloud URL after deployment)*
+=======
+# Codenixia-AI-Powered-Bussiness-Assistant-
+>>>>>>> 696eb3707e9cb2b05fcbb3ed5610ce3a541d7757
