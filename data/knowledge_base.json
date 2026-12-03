@@ -1,0 +1,38 @@
+[
+  {
+    "id": "overview",
+    "topic": "About Codenixia AI & Automation Solutions",
+    "keywords": ["about", "codenixia", "company", "overview", "who", "contact", "location", "pune", "support", "hours", "website"],
+    "content": "Codenixia (Pune, India | www.codenixia.com) is an AI, LLM, and Automation solutions and training organization. We help students and engineers build production AI systems through our internship and training programs, and we help businesses automate lead management, customer support, and internal workflows. Support hours: Monday to Saturday, 10:00 AM - 7:00 PM IST."
+  },
+  {
+    "id": "course_ai_llm",
+    "topic": "AI & LLM Engineering Program",
+    "keywords": ["ai", "llm", "bootcamp", "course", "program", "internship", "gemini", "openai", "langchain", "rag", "agent", "syllabus", "fee", "price", "duration"],
+    "content": "Program: AI & LLM Engineering Program. Duration: 12 Weeks (Live sessions + practical mentorship). Fee: INR 24,999 (EMI options available). Prerequisites: Basic Python knowledge. Curriculum: Prompt Engineering, Gemini & OpenAI APIs, Retrieval-Augmented Generation (RAG) with Vector Databases, AI Agents & Tool Calling, FastAPI/Streamlit deployment, and production capstone projects."
+  },
+  {
+    "id": "course_automation",
+    "topic": "Python & Business Workflow Automation Track",
+    "keywords": ["automation", "workflow", "python", "n8n", "zapier", "api", "email", "crm", "course", "fee", "duration"],
+    "content": "Program: Python & Business Workflow Automation Track. Duration: 8 Weeks (Hands-on labs). Fee: INR 16,999. Prerequisites: Beginner-friendly (Python basics covered in Week 1). Curriculum: REST APIs & Webhooks, Automated Email & Notification Pipelines, SQLite/MongoDB/Google Sheets integration, AI-powered lead processing, and cloud deployment."
+  },
+  {
+    "id": "course_data_analytics",
+    "topic": "Applied Data Analytics & BI Track",
+    "keywords": ["data", "analytics", "sql", "bi", "dashboard", "pandas", "powerbi", "tableau", "fee", "duration"],
+    "content": "Program: Applied Data Analytics & BI. Duration: 10 Weeks. Fee: INR 19,999. Prerequisites: None. Curriculum: SQL & relational databases (SQLite/PostgreSQL), Python data analysis with Pandas, interactive admin dashboards, business KPI design, and automated reporting."
+  },
+  {
+    "id": "corporate_services",
+    "topic": "Business AI Assistants & Workflow Automation Services",
+    "keywords": ["business", "corporate", "service", "consulting", "chatbot", "lead", "custom", "pricing", "quote", "enterprise", "demo"],
+    "content": "For businesses and startups, Codenixia designs and deploys custom AI Assistants, automated lead qualification pipelines, customer support chatbots, and internal workflow automations. Typical engagement: 2-6 weeks depending on integrations (CRM, Email/SMTP, Webhooks, internal knowledge bases). Custom project pricing starts at INR 45,000. Submit the Lead Capture form to schedule a discovery call."
+  },
+  {
+    "id": "admissions_faq",
+    "topic": "Admissions, Certification, Refunds & Placement Support",
+    "keywords": ["certificate", "certification", "refund", "placement", "job", "internship", "emi", "enroll", "join", "demo", "trial"],
+    "content": "Admissions & FAQs: 1) Every graduate receives a verified Project & Completion Certificate. 2) Career support includes GitHub portfolio reviews, system design prep, and mock technical interviews. 3) Free 7-day refund policy if you are unsatisfied after Week 1. 4) To enroll or request a demo session, submit your details in the Lead Capture tab and our team will respond within 24 hours."
+  }
+]

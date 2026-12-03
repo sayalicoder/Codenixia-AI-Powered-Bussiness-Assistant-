@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" width="1100" height="620" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="1100" height="620" fill="#f8fafc"/>
+  <text x="550" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">
+    AI-Powered Business Automation Assistant — System Architecture
+  </text>
+
+  <!-- User -->
+  <rect x="40" y="230" width="150" height="120" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" filter="url(#shadow)"/>
+  <text x="115" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#0369a1">End User /</text>
+  <text x="115" y="298" text-anchor="middle" font-size="16" font-weight="700" fill="#0369a1">Admin</text>
+  <text x="115" y="325" text-anchor="middle" font-size="12" fill="#334155">Browser Session</text>
+
+  <!-- Streamlit App -->
+  <rect x="250" y="90" width="230" height="420" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="2.5" filter="url(#shadow)"/>
+  <text x="365" y="122" text-anchor="middle" font-size="16" font-weight="700" fill="#4338ca">Streamlit Web App</text>
+  <text x="365" y="142" text-anchor="middle" font-size="12" fill="#64748b">(app.py)</text>
+
+  <rect x="275" y="165" width="180" height="80" rx="8" fill="#eef2ff" stroke="#6366f1"/>
+  <text x="365" y="198" text-anchor="middle" font-size="14" font-weight="600" fill="#312e81">1. AI Chatbot Tab</text>
+  <text x="365" y="220" text-anchor="middle" font-size="11" fill="#475569">Q&amp;A + Knowledge Sources</text>
+
+  <rect x="275" y="270" width="180" height="80" rx="8" fill="#eef2ff" stroke="#6366f1"/>
+  <text x="365" y="303" text-anchor="middle" font-size="14" font-weight="600" fill="#312e81">2. Lead Capture Tab</text>
+  <text x="365" y="325" text-anchor="middle" font-size="11" fill="#475569">Validated Inquiry Form</text>
+
+  <rect x="275" y="375" width="180" height="80" rx="8" fill="#eef2ff" stroke="#6366f1"/>
+  <text x="365" y="408" text-anchor="middle" font-size="14" font-weight="600" fill="#312e81">3. Admin Dashboard</text>
+  <text x="365" y="430" text-anchor="middle" font-size="11" fill="#475569">Leads, Logs, CSV Export</text>
+
+  <!-- Core Backend Modules -->
+  <rect x="550" y="90" width="230" height="125" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2" filter="url(#shadow)"/>
+  <text x="665" y="125" text-anchor="middle" font-size="15" font-weight="700" fill="#065f46">Knowledge Retrieval</text>
+  <text x="665" y="148" text-anchor="middle" font-size="12" fill="#047857">knowledge_base.py</text>
+  <text x="665" y="178" text-anchor="middle" font-size="12" fill="#334155">Keyword-scored matching</text>
+  <text x="665" y="196" text-anchor="middle" font-size="12" fill="#334155">over knowledge_base.json</text>
+
+  <rect x="550" y="245" width="230" height="125" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2" filter="url(#shadow)"/>
+  <text x="665" y="280" text-anchor="middle" font-size="15" font-weight="700" fill="#9a3412">Automation Engine</text>
+  <text x="665" y="303" text-anchor="middle" font-size="12" fill="#c2410c">automation.py</text>
+  <text x="665" y="332" text-anchor="middle" font-size="12" fill="#334155">1. AI Lead Enrichment</text>
+  <text x="665" y="350" text-anchor="middle" font-size="12" fill="#334155">2. SMTP Email + Webhook</text>
+
+  <rect x="550" y="400" width="230" height="110" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2" filter="url(#shadow)"/>
+  <text x="665" y="435" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">SQLite Storage</text>
+  <text x="665" y="458" text-anchor="middle" font-size="12" fill="#475569">database.py (assistant.db)</text>
+  <text x="665" y="485" text-anchor="middle" font-size="12" fill="#334155">leads | chat_logs | automation_logs</text>
+
+  <!-- External Services -->
+  <rect x="855" y="110" width="205" height="125" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#shadow)"/>
+  <text x="957" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#92400e">Google Gemini API</text>
+  <text x="957" y="172" text-anchor="middle" font-size="12" fill="#b45309">llm_service.py</text>
+  <text x="957" y="202" text-anchor="middle" font-size="12" fill="#334155">Grounded Chat + JSON</text>
+  <text x="957" y="220" text-anchor="middle" font-size="12" fill="#334155">Lead Enrichment</text>
+
+  <rect x="855" y="275" width="205" height="125" rx="12" fill="#fce7f3" stroke="#db2777" stroke-width="2" filter="url(#shadow)"/>
+  <text x="957" y="313" text-anchor="middle" font-size="16" font-weight="700" fill="#9d174d">Email / Webhook</text>
+  <text x="957" y="337" text-anchor="middle" font-size="12" fill="#be185d">SMTP (STARTTLS) / HTTP</text>
+  <text x="957" y="367" text-anchor="middle" font-size="12" fill="#334155">Lead Confirmation &amp;</text>
+  <text x="957" y="385" text-anchor="middle" font-size="12" fill="#334155">Admin Alert Delivery</text>
+
+  <!-- Arrows -->
+  <line x1="190" y1="290" x2="248" y2="290" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="455" y1="205" x2="548" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="455" y1="310" x2="548" y2="310" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="455" y1="415" x2="548" y2="450" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <line x1="780" y1="155" x2="853" y2="165" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="780" y1="285" x2="853" y2="195" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="780" y1="325" x2="853" y2="335" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="665" y1="370" x2="665" y2="398" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>
