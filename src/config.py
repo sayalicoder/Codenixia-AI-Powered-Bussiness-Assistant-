@@ -66,7 +66,7 @@ def load_settings() -> Settings:
 
     return Settings(
         gemini_api_key=_get_setting("GEMINI_API_KEY", ""),
-        gemini_model=_get_setting("GEMINI_MODEL", "gemini-2.5-flash"),
+        gemini_model=_get_setting("GEMINI_MODEL", "gemini-3.5-flash-lite"),
         admin_password=_get_setting("ADMIN_PASSWORD", "admin123"),
         sqlite_db_path=db_path,
         smtp_host=_get_setting("SMTP_HOST", "smtp.gmail.com"),

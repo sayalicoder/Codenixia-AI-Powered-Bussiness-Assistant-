@@ -19,7 +19,7 @@ from src.validators import validate_lead_form
 def _make_test_settings(db_path: Path, smtp_user: str = "") -> Settings:
     return Settings(
         gemini_api_key="",
-        gemini_model="gemini-2.5-flash",
+        gemini_model="gemini-3.5-flash-lite",
         admin_password="secret",
         sqlite_db_path=db_path,
         smtp_host="smtp.gmail.com",
